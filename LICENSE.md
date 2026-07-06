@@ -1,4 +1,4 @@
-# 
+# Automatic Android Studio plugins for Mac OS | Exclusive Android Studio plugins for PC Windows. Featuring backup-restore and schema-designer — optimized for maximum performance on every platform.
 
 
 
